@@ -55,6 +55,7 @@ export const projects = [
             github: 'https://github.com/shahzaibalijamro/nimbus_weather_app',
             live: 'https://github.com/shahzaibalijamro/nimbus_weather_app/releases',
         },
+        video: 'https://res.cloudinary.com/dacvedc6z/video/upload/v1796487171/nimbus_presentation_1_bfhazh.mp4',
     },
     {
         title: 'Waqt | Flutter Prayer Times App',
